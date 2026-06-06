@@ -1,0 +1,87 @@
+{
+  "pages": [
+    {
+      "path": "pages/home/index",
+      "style": {
+        "navigationBarTitleText": "Life Lab",
+        "navigationStyle": "custom"
+      }
+    },
+    {
+      "path": "pages/templates/index",
+      "style": {
+        "navigationBarTitleText": "选择实验",
+        "navigationBarBackgroundColor": "#F7F5F2",
+        "navigationBarTextStyle": "black"
+      }
+    },
+    {
+      "path": "pages/experiment/create",
+      "style": {
+        "navigationBarTitleText": "创建实验",
+        "navigationBarBackgroundColor": "#F7F5F2",
+        "navigationBarTextStyle": "black"
+      }
+    },
+    {
+      "path": "pages/record/index",
+      "style": {
+        "navigationBarTitleText": "今日记录",
+        "navigationBarBackgroundColor": "#F7F5F2",
+        "navigationBarTextStyle": "black"
+      }
+    },
+    {
+      "path": "pages/experiment/detail",
+      "style": {
+        "navigationBarTitleText": "实验详情",
+        "navigationBarBackgroundColor": "#F7F5F2",
+        "navigationBarTextStyle": "black"
+      }
+    },
+    {
+      "path": "pages/report/index",
+      "style": {
+        "navigationBarTitleText": "实验报告",
+        "navigationBarBackgroundColor": "#F7F5F2",
+        "navigationBarTextStyle": "black"
+      }
+    },
+    {
+      "path": "pages/settings/index",
+      "style": {
+        "navigationBarTitleText": "设置",
+        "navigationBarBackgroundColor": "#F7F5F2",
+        "navigationBarTextStyle": "black"
+      }
+    }
+  ],
+  "globalStyle": {
+    "navigationBarTextStyle": "black",
+    "navigationBarBackgroundColor": "#F7F5F2",
+    "backgroundColor": "#F7F5F2",
+    "app-plus": {
+      "background": "#F7F5F2"
+    }
+  },
+  "tabBar": {
+    "color": "#999999",
+    "selectedColor": "#5A8F7B",
+    "backgroundColor": "#FFFFFF",
+    "borderStyle": "white",
+    "list": [
+      {
+        "pagePath": "pages/home/index",
+        "text": "首页",
+        "iconPath": "static/icons/tab_home.png",
+        "selectedIconPath": "static/icons/tab_home.png"
+      },
+      {
+        "pagePath": "pages/settings/index",
+        "text": "设置",
+        "iconPath": "static/icons/tab_settings.png",
+        "selectedIconPath": "static/icons/tab_settings.png"
+      }
+    ]
+  }
+}
